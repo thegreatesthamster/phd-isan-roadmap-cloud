@@ -1,0 +1,2595 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แผนเตรียมตัวพิชิตทุน ป.เอก ต่างประเทศ & เส้นทางอาจารย์ ม.ภาคอีสาน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --muted: #64748b;
+      --brand: #1e40af;
+      --brand-hover: #1e3a8a;
+      --brand-soft: #eff6ff;
+      --brand-border: #bfdbfe;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --font: "IBM Plex Sans Thai", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header & Hero Shell */
+    .hero-header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f766e 100%);
+      color: #ffffff;
+      padding: var(--space-8) var(--space-4) var(--space-6);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.45fr 1fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: 13px;
+      font-weight: 600;
+      color: #bae6fd;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: var(--space-3);
+    }
+
+    .hero-title {
+      margin: 0 0 var(--space-2);
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 var(--space-4);
+      color: #e2e8f0;
+      font-size: 15px;
+      max-width: 680px;
+    }
+
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    .profile-tag {
+      font-size: 13px;
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .progress-panel {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: var(--space-2);
+    }
+
+    .progress-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+
+    .progress-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: #5eead4;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: rgba(15, 23, 42, 0.45);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: var(--space-3);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .progress-caption {
+      margin: 0;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .sync-status-bar {
+      margin-top: var(--space-3);
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2);
+      font-size: 12.5px;
+      color: #e2e8f0;
+    }
+
+    .sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #94a3b8;
+    }
+
+    .sync-dot.ok {
+      background: #2dd4bf;
+    }
+
+    .sync-dot.busy {
+      background: #fbbf24;
+    }
+
+    .sync-dot.err {
+      background: #f87171;
+    }
+
+    /* Navigation Tabs */
+    .nav-bar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: var(--space-2);
+      overflow-x: auto;
+      padding: var(--space-3) 0;
+      scrollbar-width: none;
+    }
+
+    .nav-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 8px 16px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--brand);
+    }
+
+    .tab-btn:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .tab-btn.active {
+      background: var(--brand-soft);
+      color: var(--brand);
+      border-color: var(--brand-border);
+    }
+
+    /* Main Content Sections */
+    main {
+      padding: var(--space-6) 0 var(--space-8);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .section-intro {
+      margin-bottom: var(--space-6);
+    }
+
+    .section-title {
+      margin: 0 0 var(--space-1);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Cards & Callouts */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: var(--space-5);
+    }
+
+    .callout {
+      border-radius: var(--radius-md);
+      padding: var(--space-4) var(--space-5);
+      margin-bottom: var(--space-6);
+      border: 1px solid var(--border);
+    }
+
+    .callout-info {
+      background: var(--brand-soft);
+      border-color: var(--brand-border);
+    }
+
+    .callout-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+    }
+
+    .callout-accent {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .callout-title {
+      margin: 0 0 var(--space-1);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .callout-text {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* Two-column layout for Roadmap */
+    .roadmap-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .roadmap-layout {
+        grid-template-columns: 1.6fr 1fr;
+      }
+    }
+
+    .phase-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .phase-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: var(--space-5);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .phase-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-2);
+      margin-bottom: var(--space-3);
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .phase-period {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--brand);
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .phase-name {
+      margin: 6px 0 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Checklist Styling */
+    .checklist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-3);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .check-item:hover {
+      border-color: var(--border-strong);
+      background: #ffffff;
+    }
+
+    .check-item.done {
+      background: #f8fafc;
+      border-color: var(--border);
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .check-label {
+      flex: 1;
+      font-size: 14px;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .check-item.done .check-label {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .check-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      text-decoration: none;
+    }
+
+    .delete-inline-btn {
+      font: inherit;
+      font-size: 12px;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+
+    .delete-inline-btn:hover {
+      color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+    }
+
+    /* Forms & Inputs */
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: var(--space-3);
+      margin-bottom: var(--space-3);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      font: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      width: 100%;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: 2px solid var(--brand);
+      outline-offset: 1px;
+      border-color: var(--brand);
+    }
+
+    .form-error {
+      font-size: 13px;
+      color: var(--danger);
+      margin: 0 0 var(--space-3);
+      display: none;
+    }
+
+    .btn {
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--brand-hover);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-accent:hover:not(:disabled) {
+      background: #0d625b;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink-secondary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-subtle);
+      color: var(--ink);
+    }
+
+    .btn-danger-ghost {
+      background: transparent;
+      color: var(--danger);
+      border-color: #fecaca;
+      padding: 5px 10px;
+      font-size: 12.5px;
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--danger-soft);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      align-items: center;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin-bottom: var(--space-5);
+    }
+
+    .filter-pill {
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .filter-pill.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+
+    /* Scholarship Cards Grid */
+    .scholarship-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .scholar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-4);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .scholar-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-2);
+      margin-bottom: var(--space-2);
+    }
+
+    .scholar-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .tag-ready {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .tag-caution {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border: 1px solid var(--warn-border);
+    }
+
+    .scholar-title {
+      margin: 0 0 var(--space-2);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .scholar-meta {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .scholar-meta strong {
+      color: var(--ink);
+    }
+
+    .scholar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--border);
+    }
+
+    .ext-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ext-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 620px;
+    }
+
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .num-col {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Strategy Grid */
+    .strategy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-4);
+      margin-top: var(--space-5);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: var(--space-6) var(--space-4);
+      background: var(--surface-subtle);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tracker-block {
+      margin-bottom: var(--space-6);
+    }
+
+    .tracker-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-2);
+      margin-bottom: var(--space-4);
+    }
+
+    .tracker-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .research-ideas {
+      margin: var(--space-2) 0 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .research-ideas li {
+      margin-bottom: 6px;
+    }
+
+    /* Cloud Sync Styles */
+    .sync-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+
+    @media (min-width: 900px) {
+      .sync-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .sync-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      border: 1px solid var(--brand-border);
+      margin-bottom: var(--space-2);
+    }
+
+    .sync-badge.accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-border);
+    }
+
+    .sync-badge.warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .log-box {
+      margin-top: var(--space-3);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      display: none;
+    }
+
+    .log-box.show {
+      display: block;
+    }
+
+    .log-box.ok {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .log-box.err {
+      background: var(--danger-soft);
+      border-color: #fecaca;
+      color: var(--danger);
+    }
+
+    .hint-text {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+
+    .code-inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 50;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero-header">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">แผนยุทธศาสตร์ขอทุน ป.เอก & เส้นทางสู่อาจารย์มหาวิทยาลัยภาคอีสาน</div>
+        <h1 class="hero-title">ระบบติดตามการเตรียมตัวเรียนต่อปริญญาเอกต่างประเทศ</h1>
+        <p class="hero-subtitle">
+          ปรับไทม์ไลน์เฉพาะสำหรับผู้กำลังจบ ป.โท เดือนมีนาคม 2570 (รอตีพิมพ์วารสาร) และวางแผนสอบ IELTS ช่วงมีนาคม–พฤษภาคม 2570
+        </p>
+        <div class="profile-tags">
+          <span class="profile-tag">ป.ตรี: Industrial Engineering</span>
+          <span class="profile-tag">ป.โท: Logistics & Industrial Management Eng. (คาดจบ มี.ค. 70)</span>
+          <span class="profile-tag">เป้าหมาย ป.เอก: AI / Smart Logistics / IE</span>
+          <span class="profile-tag">เป้าหมายอาชีพ: อาจารย์ ม.ภาคอีสาน</span>
+        </div>
+      </div>
+
+      <div class="progress-panel" aria-live="polite">
+        <div class="progress-header">
+          <span class="progress-label">ความคืบหน้าแผนการเตรียมตัวรวม</span>
+          <span class="progress-value" id="overallProgressPct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="overallProgressBar"></div>
+        </div>
+        <p class="progress-caption" id="overallProgressText">เริ่มติ๊กเช็กลิสต์แต่ละระยะเพื่อติดตามความพร้อมของคุณ</p>
+        <div class="sync-status-bar">
+          <span class="sync-pill">
+            <span class="sync-dot" id="headerSyncDot"></span>
+            <span id="headerSyncText">บันทึกในเครื่อง (LocalStorage)</span>
+          </span>
+          <button type="button" class="btn btn-secondary" id="quickSyncBtn" style="padding: 5px 12px; font-size: 12.5px;">ตั้งค่า Cloud / สำรองข้อมูล</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="เมนูหลัก">
+    <div class="container nav-tabs" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="roadmap">1. แผนเตรียมตัว & เช็กลิสต์</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="scholarships">2. คัดสรรทุนการศึกษา</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="ucas">3. เจาะลึกทุน UCAS & จีน</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="trackers">4. สมุดบันทึกติดตามผล</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="cloudsync">5. ซิงก์ Cloud & สำรองข้อมูล</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- TAB 1: ROADMAP & CHECKLIST -->
+    <section id="tab-roadmap" class="tab-panel active" role="tabpanel">
+      <div class="callout callout-accent">
+        <h2 class="callout-title">จุดเปลี่ยนสำคัญของแผน: จบ ป.โท มีนาคม 2570 + มีผลงานตีพิมพ์วารสาร</h2>
+        <p class="callout-text">
+          ไม่ต้องกังวลกับทุน ก.พ. (กระทรวง อว.) รอบปิดรับ 29 ธ.ค. 2569 เพราะระดับ ป.เอก เดี่ยวกำหนดให้ต้องสำเร็จการศึกษา ป.โท แล้ว (ยกเว้นอายุไม่เกิน 35 ปีและใช้วุฒิ ป.ตรี สมัครโทควบเอกในสาขาใหม่ที่ไม่ซ้ำ ป.โท เดิม) การทุ่มเวลาปิดจบ ป.โท ในเดือนมีนาคมพร้อมบทความวารสาร จะเป็นแต้มต่อสำคัญในการขอใบตอบรับจาก Professor ต่างประเทศและสมัครอาจารย์มหาวิทยาลัยในภาคอีสาน
+        </p>
+      </div>
+
+      <div class="roadmap-layout">
+        <div>
+          <div class="section-intro">
+            <h2 class="section-title">ไทม์ไลน์ปฏิบัติการ (ธ.ค. 2569 – ธ.ค. 2570)</h2>
+            <p class="section-desc">คลิกติ๊กถูกเมื่อดำเนินการเสร็จในแต่ละขั้นตอน ระบบจะคำนวณความคืบหน้าให้อัตโนมัติ</p>
+          </div>
+
+          <div id="roadmapPhases" class="phase-list"></div>
+
+          <!-- Add custom checklist task -->
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3 class="callout-title" style="margin-bottom: var(--space-3);">เพิ่มรายการเตรียมตัวส่วนตัว</h3>
+            <form id="customTaskForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="customTaskPhase">ช่วงเวลา</label>
+                  <select id="customTaskPhase">
+                    <option value="p1">ธ.ค. 2569 – ก.พ. 2570</option>
+                    <option value="p2">มี.ค. 2570</option>
+                    <option value="p3">เม.ย. – มิ.ย. 2570</option>
+                    <option value="p4">ก.ค. – ก.ย. 2570</option>
+                    <option value="p5">ต.ค. – ธ.ค. 2570</option>
+                  </select>
+                </div>
+                <div class="field" style="grid-column: span 2;">
+                  <label for="customTaskTitle">สิ่งที่ต้องทำ</label>
+                  <input type="text" id="customTaskTitle" placeholder="เช่น นัดอาจารย์ที่ปรึกษาตรวจร่าง Research Proposal">
+                </div>
+              </div>
+              <p class="form-error" id="customTaskError">กรุณาระบุสิ่งที่ต้องทำก่อนบันทึก</p>
+              <button type="submit" class="btn btn-primary">+ เพิ่มเข้าเช็กลิสต์</button>
+            </form>
+          </div>
+        </div>
+
+        <aside class="side-stack">
+          <div class="card">
+            <h3 class="section-title" style="font-size: 17px; margin-bottom: var(--space-1);">คลังเอกสารสำคัญ (Document Checklist)</h3>
+            <p class="section-desc" style="margin-bottom: var(--space-3);">เตรียมไฟล์ PDF ภาษาอังกฤษให้พร้อมสำหรับยื่นทุนและส่งหา Professor</p>
+            <ul id="docChecklist" class="checklist"></ul>
+          </div>
+
+          <div class="card">
+            <h3 class="callout-title">ไอเดียหัวข้อวิจัยเชื่อมโจทย์ภาคอีสาน</h3>
+            <p class="callout-text">ผสานพื้นฐาน IE + Logistics เข้ากับ AI เพื่อตอบโจทย์ยุทธศาสตร์พื้นที่:</p>
+            <ul class="research-ideas">
+              <li><strong>AI Optimization</strong> สำหรับโลจิสติกส์ข้ามพรมแดนรถไฟไทย–ลาว–จีน</li>
+              <li><strong>Smart Cold Chain</strong> สำหรับบริหารจัดการสินค้าเกษตรมูลค่าสูงในภาคอีสาน</li>
+              <li><strong>Digital Twin & Predictive Maintenance</strong> สำหรับยกระดับโรงงานอุตสาหกรรม</li>
+            </ul>
+          </div>
+
+          <div class="callout callout-warn" style="margin-bottom: 0;">
+            <h3 class="callout-title">ข้อควรระวังเรื่อง "ความตรงสายของวุฒิ"</h3>
+            <p class="callout-text">
+              มหาวิทยาลัยไทยมักพิจารณาความต่อเนื่องของวุฒิ <strong>ตรี–โท–เอก</strong> หากต้องการกลับมาสอนภาควิชาวิศวกรรมอุตสาหการหรือโลจิสติกส์ แนะนำให้เลือกเรียน ป.เอก ในภาควิชา <strong>Industrial & Systems Engineering / Operations Research / Logistics Engineering</strong> ที่มีแล็บวิจัยด้าน AI & Machine Learning แทนการข้ามไปภาควิชา Pure Computer Science โดยตรง
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: SCHOLARSHIPS -->
+    <section id="tab-scholarships" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <h2 class="section-title">ทุนการศึกษาต่างประเทศที่สอดคล้องกับแผนของคุณ</h2>
+        <p class="section-desc">คัดกรองตามเงื่อนไขจบ ป.โท มีนาคม 2570, แผนสอบ IELTS มี.ค.–พ.ค. 2570 และเป้าหมายการเป็นอาจารย์ในภาคอีสาน</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="กรองประเภททุน">
+        <button class="filter-pill active" data-filter="all">ทั้งหมด</button>
+        <button class="filter-pill" data-filter="ready2570">ยื่นทันหลัง มี.ค. 2570</button>
+        <button class="filter-pill" data-filter="thai">ทุนรัฐบาลไทย / ม.ต้นสังกัดอีสาน</button>
+        <button class="filter-pill" data-filter="foreign">ทุนรัฐบาลต่างประเทศ / มหาวิทยาลัยโลก</button>
+      </div>
+
+      <div id="scholarshipGrid" class="scholarship-grid"></div>
+    </section>
+
+    <!-- TAB 3: UCAS & CHINA DEEP DIVE -->
+    <section id="tab-ucas" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <h2 class="section-title">เจาะลึกทุน UCAS (University of Chinese Academy of Sciences)</h2>
+        <p class="section-desc">เปรียบเทียบ 2 ช่องทางสมัครสำหรับคนไทย พร้อมข้อดีและจุดที่ต้องตรวจสอบก่อนตัดสินใจ</p>
+      </div>
+
+      <div class="callout callout-info">
+        <h3 class="callout-title">ทำไม UCAS จึงน่าสนใจสำหรับสาย AI + Smart Logistics?</h3>
+        <p class="callout-text">
+          UCAS เป็นมหาวิทยาลัยวิจัยระดับบัณฑิตศึกษาภายใต้สถาบันบัณฑิตวิทยาศาสตร์จีน (CAS) ที่มีสถาบันวิจัยเฉพาะทางกว่า 100 แห่งทั่วจีน สำนักงาน ก.พ. มีความร่วมมือส่งนักเรียนทุนไปเรียนโดยตรง จึงมั่นใจเรื่องการรับรองคุณวุฒิเพื่อกลับมาเป็นอาจารย์มหาวิทยาลัยรัฐ และสอดคล้องกับยุทธศาสตร์โลจิสติกส์ข้ามพรมแดนอีสาน–จีน
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 24%;">ประเด็นเปรียบเทียบ</th>
+              <th style="width: 38%;">ช่องทางที่ 1: ทุน ก.พ. × UCAS</th>
+              <th style="width: 38%;">ช่องทางที่ 2: สมัครตรงกับ UCAS (ทุน CAS-ANSO / CSC)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>กำหนดปิดรับสมัคร</strong></td>
+              <td>รอบปี 2570 ปิด 29 ม.ค. 2570 (5 ทุน ป.เอก) — <strong>เล็งยื่นรอบปี 2571 ช่วงปลายปี 2570</strong></td>
+              <td>รอบปี 2027 ปิดรับ <strong>28 กุมภาพันธ์ 2570</strong> (หรือรอสมัครรอบถัดไปปลายปี 2570)</td>
+            </tr>
+            <tr>
+              <td><strong>สถานะกำลังจบ ป.โท (มี.ค. 70)</strong></td>
+              <td><strong>ยื่นรอบ ม.ค. 70 ไม่ได้</strong> (ต้องสำเร็จ ป.โท แล้ว และ GPA ≥ 3.50) แต่ยื่นรอบปลายปี 2570 ได้เต็มตัว</td>
+              <td><strong>ยื่นได้</strong> สามารถใช้ใบคาดว่าจะจบ (Pre-graduation Certificate) ก่อนเดือน ก.ย. ได้</td>
+            </tr>
+            <tr>
+              <td><strong>เกณฑ์ผลสอบภาษาอังกฤษ</strong></td>
+              <td>ต้องมีผล <strong>IELTS ≥ 6.0 หรือ TOEFL ≥ 79</strong> ณ วันสมัคร (ไม่ต้องสอบข้อเขียน ก.พ. ใช้เอกสารและสัมภาษณ์)</td>
+              <td>หลายสถาบันในเครือรับใบรับรองภาษาอังกฤษจากมหาวิทยาลัยเดิม (EPC) ได้ แต่การมี IELTS จะเพิ่มโอกาสสูงขึ้น</td>
+            </tr>
+            <tr>
+              <td><strong>สิทธิประโยชน์ & ค่าครองชีพ</strong></td>
+              <td>ฟรีค่าเทอม–ที่พัก + เงินเดือนตามเรต ก.พ. (ปีแรก) และเรต UCAS</td>
+              <td>ฟรีค่าเทอม + ตั๋วเครื่องบิน + ประกันสุขภาพ + เงินเดือนปลอดภาษี <strong>6,000–7,000 หยวน/เดือน</strong> (ราว 28,000–33,000 บาท สำหรับทุน CAS-ANSO ผู้เกิดตั้งแต่ 1 ม.ค. 2535)</td>
+            </tr>
+            <tr>
+              <td><strong>ข้อผูกพันหลังเรียนจบ</strong></td>
+              <td>กลับมาปฏิบัติงานภาครัฐ/มหาวิทยาลัยรัฐตามที่ ก.พ. กำหนด <strong>2 เท่าของเวลาทุน</strong></td>
+              <td><strong>ไม่มีข้อผูกพันใช้ทุน</strong> สามารถกลับมาสมัครเป็นอาจารย์มหาวิทยาลัยในภาคอีสานได้อย่างอิสระ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="strategy-grid">
+        <div class="card">
+          <h3 class="callout-title">1. เช็กเกณฑ์ QS / THE Ranking ของ ม.ปลายทาง</h3>
+          <p class="callout-text">
+            เนื่องจาก UCAS เน้นระดับบัณฑิตศึกษาเป็นหลัก บางครั้งชื่อ UCAS จึงไม่ปรากฏในตารางจัดอันดับทั่วไปอย่าง QS World University Rankings หากมหาวิทยาลัยในอีสานที่คุณเล็งไว้กำหนดว่า <em>"ต้องจบจากมหาวิทยาลัย Top 500 ของ QS/THE"</em> แนะนำให้เช็กประกาศก่อน หรือพิจารณาสมัครทุน <strong>CAS-ANSO ผ่าน USTC</strong> ซึ่งมีอันดับ QS/THE สูงชัดเจนแทน (ห้ามกดส่งใบสมัครทุน ANSO ทั้งสองแห่งพร้อมกันในปีเดียวกันเพราะจะถูกตัดสิทธิ์)
+          </p>
+        </div>
+        <div class="card">
+          <h3 class="callout-title">2. การติดต่อหา Supervisor ล่วงหน้า</h3>
+          <p class="callout-text">
+            ก่อนยื่นสมัครต้องส่งอีเมลติดต่อ Professor ในสถาบันวิจัยของ CAS ให้ตอบรับก่อนเสมอ แนะนำให้คัดเลือกอาจารย์ที่ตีพิมพ์บทความภาษาอังกฤษสม่ำเสมอและมีนักศึกษาต่างชาติในแล็บ เพื่อลดอุปสรรคด้านภาษาจีนระหว่างทำวิจัยเต็มเวลา
+          </p>
+        </div>
+        <div class="card">
+          <h3 class="callout-title">3. ความเข้มข้นของการประเมินระหว่างเรียน</h3>
+          <p class="callout-text">
+            รูปแบบการเรียนคือเรียนวิชาพื้นฐานที่ปักกิ่งแล้วแยกไปทำวิจัยเต็มเวลาในสถาบันวิจัยของ CAS โดยมีการสอบวัดคุณสมบัติ (Qualification Test) และการประเมินประจำปีที่เข้มงวด พร้อมโอกาสตีพิมพ์วารสาร Scopus Q1/Q2 สูงมาก
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PERSONAL TRACKERS -->
+    <section id="tab-trackers" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <h2 class="section-title">สมุดบันทึกติดตามผลส่วนตัว</h2>
+        <p class="section-desc">บันทึกคะแนนซ้อม/สอบจริง IELTS, รายชื่อ Professor ที่ส่งอีเมลติดต่อ และตำแหน่งอาจารย์ในภาคอีสานที่เปิดรับ</p>
+      </div>
+
+      <!-- Tracker 1: IELTS -->
+      <div class="card tracker-block">
+        <div class="tracker-head">
+          <div>
+            <h3 class="tracker-title">1. บันทึกคะแนน IELTS (เป้าหมาย Overall ≥ 6.5 และทุกพาร์ท ≥ 6.0)</h3>
+            <p class="section-desc">เปรียบเทียบพัฒนาการตั้งแต่ Mock Test จนถึงวันสอบจริงช่วง มี.ค.–พ.ค. 2570</p>
+          </div>
+        </div>
+
+        <form id="ieltsForm" novalidate style="margin-bottom: var(--space-4);">
+          <div class="form-row">
+            <div class="field">
+              <label for="ieltsDate">วันที่สอบ / ซ้อม</label>
+              <input type="date" id="ieltsDate">
+            </div>
+            <div class="field">
+              <label for="ieltsType">ประเภท</label>
+              <select id="ieltsType">
+                <option value="Mock Test">Mock Test (ซ้อมสอบ)</option>
+                <option value="สอบจริงรอบแรก">สอบจริงรอบแรก</option>
+                <option value="สอบจริง / One Skill Retake">สอบจริง / One Skill Retake</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ieltsL">Listening</label>
+              <input type="number" id="ieltsL" min="0" max="9" step="0.5" placeholder="0.0 - 9.0">
+            </div>
+            <div class="field">
+              <label for="ieltsR">Reading</label>
+              <input type="number" id="ieltsR" min="0" max="9" step="0.5" placeholder="0.0 - 9.0">
+            </div>
+            <div class="field">
+              <label for="ieltsW">Writing</label>
+              <input type="number" id="ieltsW" min="0" max="9" step="0.5" placeholder="0.0 - 9.0">
+            </div>
+            <div class="field">
+              <label for="ieltsS">Speaking</label>
+              <input type="number" id="ieltsS" min="0" max="9" step="0.5" placeholder="0.0 - 9.0">
+            </div>
+          </div>
+          <p class="form-error" id="ieltsError">กรุณากรอกวันที่และคะแนนทุกพาร์ทให้อยู่ในช่วง 0.0 – 9.0</p>
+          <button type="submit" class="btn btn-primary">+ บันทึกผลคะแนน IELTS</button>
+        </form>
+
+        <div id="ieltsListContainer"></div>
+      </div>
+
+      <!-- Tracker 2: Cold Email Professor -->
+      <div class="card tracker-block">
+        <div class="tracker-head">
+          <div>
+            <h3 class="tracker-title">2. ทะเบียนการติดต่อ Professor ต่างประเทศ (เป้าหมาย 10–15 ท่าน)</h3>
+            <p class="section-desc">ติดตามสถานะการส่ง Cold Email ขอสัมภาษณ์และใบตอบรับเบื้องต้น (Acceptance Letter)</p>
+          </div>
+        </div>
+
+        <form id="profForm" novalidate style="margin-bottom: var(--space-4);">
+          <div class="form-row">
+            <div class="field">
+              <label for="profName">ชื่อ Professor</label>
+              <input type="text" id="profName" placeholder="เช่น Prof. ...">
+            </div>
+            <div class="field">
+              <label for="profUni">มหาวิทยาลัย / ประเทศ</label>
+              <input type="text" id="profUni" placeholder="เช่น Tokyo Tech / ญี่ปุ่น">
+            </div>
+            <div class="field">
+              <label for="profTopic">แล็บ / หัวข้อวิจัย</label>
+              <input type="text" id="profTopic" placeholder="เช่น AI in Supply Chain">
+            </div>
+            <div class="field">
+              <label for="profStatus">สถานะการติดต่อ</label>
+              <select id="profStatus">
+                <option value="เตรียมข้อมูล">เตรียมข้อมูล</option>
+                <option value="ส่งอีเมลแล้ว">ส่งอีเมลแล้ว</option>
+                <option value="นัดสัมภาษณ์">นัดสัมภาษณ์</option>
+                <option value="ได้ใบตอบรับแล้ว">ได้ใบตอบรับแล้ว (Accepted)</option>
+                <option value="ปฏิเสธ / เต็ม">ปฏิเสธ / แล็บเต็ม</option>
+              </select>
+            </div>
+          </div>
+          <p class="form-error" id="profError">กรุณาระบุชื่อ Professor และมหาวิทยาลัย</p>
+          <button type="submit" class="btn btn-primary">+ เพิ่มรายชื่อ Professor</button>
+        </form>
+
+        <div id="profListContainer"></div>
+      </div>
+
+      <!-- Tracker 3: Isan University & Scholarship Applications -->
+      <div class="card tracker-block" style="margin-bottom: 0;">
+        <div class="tracker-head">
+          <div>
+            <h3 class="tracker-title">3. ติดตามตำแหน่งอาจารย์ ม.ภาคอีสาน & การยื่นใบสมัครทุน</h3>
+            <p class="section-desc">บันทึกประกาศรับอาจารย์วุฒิ ป.โท หรือทุนต้นสังกัด (เช่น มข., มทส., ม.อุบลฯ, มมส., มทร.อีสาน) และกำหนดส่งทุน</p>
+          </div>
+        </div>
+
+        <form id="appForm" novalidate style="margin-bottom: var(--space-4);">
+          <div class="form-row">
+            <div class="field">
+              <label for="appOrg">มหาวิทยาลัย / ชื่อทุน</label>
+              <input type="text" id="appOrg" placeholder="เช่น คณะวิศวกรรมศาสตร์ มข. / ทุน MEXT">
+            </div>
+            <div class="field">
+              <label for="appRole">สาขา / ประเภท</label>
+              <input type="text" id="appRole" placeholder="เช่น อาจารย์สาขา IE / ทุน ป.เอก">
+            </div>
+            <div class="field">
+              <label for="appDeadline">วันปิดรับสมัคร</label>
+              <input type="date" id="appDeadline">
+            </div>
+            <div class="field">
+              <label for="appStatus">สถานะ</label>
+              <select id="appStatus">
+                <option value="กำลังติดตามประกาศ">กำลังติดตามประกาศ</option>
+                <option value="กำลังเตรียมเอกสาร">กำลังเตรียมเอกสาร</option>
+                <option value="ยื่นใบสมัครแล้ว">ยื่นใบสมัครแล้ว</option>
+                <option value="รอสัมภาษณ์ / ประกาศผล">รอสัมภาษณ์ / ประกาศผล</option>
+                <option value="ผ่านการคัดเลือก">ผ่านการคัดเลือก</option>
+              </select>
+            </div>
+          </div>
+          <p class="form-error" id="appError">กรุณาระบุชื่อมหาวิทยาลัยหรือชื่อทุน</p>
+          <button type="submit" class="btn btn-primary">+ บันทึกรายการติดตาม</button>
+        </form>
+
+        <div id="appListContainer"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CLOUD SYNC & BACKUP -->
+    <section id="tab-cloudsync" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <h2 class="section-title">ระบบซิงก์ข้อมูล Cloud & สำรองข้อมูล (ครบทั้ง 3 วิธี)</h2>
+        <p class="section-desc">เลือกเชื่อมต่อวิธีที่สะดวกที่สุด ข้อมูลความลับ (PAT / API Key) จะถูกเก็บไว้เฉพาะในเบราว์เซอร์ของคุณเท่านั้น ไม่ฝังในโค้ดสาธารณะ</p>
+      </div>
+
+      <div class="callout callout-warn">
+        <h3 class="callout-title">ข้อควรระวังด้านความปลอดภัย</h3>
+        <p class="callout-text">
+          ห้ามนำ <strong>GitHub Personal Access Token (PAT)</strong> หรือ <strong>Service Role Key</strong> ไปเขียนฝังไว้ในโค้ดบน Repository สาธารณะเด็ดขาด ให้กรอกผ่านแบบฟอร์มด้านล่างนี้เพื่อให้เบราว์เซอร์ของคุณเก็บไว้ใช้งานส่วนตัวเท่านั้น
+        </p>
+      </div>
+
+      <div class="sync-grid">
+        <!-- METHOD 1: GITHUB API -->
+        <div class="card">
+          <span class="sync-badge">วิธีที่ 1: GitHub API (data.json)</span>
+          <h3 class="tracker-title" style="margin-bottom: var(--space-1);">บันทึกข้อมูลเข้า GitHub Repo โดยตรง</h3>
+          <p class="section-desc" style="margin-bottom: var(--space-4);">เหมาะสำหรับเว็บที่โฮสต์บน GitHub Pages — อ่านและเขียนไฟล์ <span class="code-inline">data.json</span> กลับเข้า Repo ผ่าน GitHub REST API</p>
+
+          <form id="githubSyncForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="ghOwner">GitHub Username / Owner</label>
+                <input type="text" id="ghOwner" placeholder="เช่น thegreatesthamster">
+              </div>
+              <div class="field">
+                <label for="ghRepo">ชื่อ Repository</label>
+                <input type="text" id="ghRepo" placeholder="เช่น phd-isan-roadmap-cloud">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="ghBranch">Branch</label>
+                <input type="text" id="ghBranch" value="main" placeholder="main">
+              </div>
+              <div class="field">
+                <label for="ghPath">ไฟล์เก็บข้อมูล</label>
+                <input type="text" id="ghPath" value="data.json" placeholder="data.json">
+              </div>
+            </div>
+            <div class="field" style="margin-bottom: var(--space-3);">
+              <label for="ghToken">Personal Access Token (Fine-grained PAT: Contents Read & Write)</label>
+              <input type="password" id="ghToken" placeholder="github_pat_... หรือ ghp_...">
+              <p class="hint-text">เก็บเฉพาะใน LocalStorage ของเบราว์เซอร์เครื่องนี้</p>
+            </div>
+            <div class="field" style="margin-bottom: var(--space-4);">
+              <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 500;">
+                <input type="checkbox" id="ghAutoSync" style="width: 16px; height: 16px; accent-color: var(--brand);">
+                ซิงก์ขึ้น GitHub อัตโนมัติเมื่อมีการแก้ไขข้อมูล (Auto-save)
+              </label>
+            </div>
+            <div class="btn-row">
+              <button type="submit" class="btn btn-secondary">บันทึกการตั้งค่า</button>
+              <button type="button" class="btn btn-primary" id="ghPullBtn">ดึงข้อมูลจาก GitHub</button>
+              <button type="button" class="btn btn-accent" id="ghPushBtn">บันทึกลง GitHub</button>
+              <button type="button" class="btn btn-danger-ghost" id="ghClearBtn">ล้าง Token</button>
+            </div>
+          </form>
+          <div id="ghLog" class="log-box"></div>
+        </div>
+
+        <!-- METHOD 2: CLOUD DATABASE (SUPABASE / FIRESTORE) -->
+        <div class="card">
+          <span class="sync-badge accent">วิธีที่ 2: Cloud Database (ซิงก์คอม & มือถือ)</span>
+          <h3 class="tracker-title" style="margin-bottom: var(--space-1);">เชื่อมต่อ Supabase หรือ Firebase Firestore</h3>
+          <p class="section-desc" style="margin-bottom: var(--space-4);">ซิงก์ข้อมูลระหว่างคอมพิวเตอร์และมือถือผ่าน Cloud REST API ฟรี</p>
+
+          <form id="cloudDbForm" novalidate>
+            <div class="field" style="margin-bottom: var(--space-3);">
+              <label for="cloudProvider">เลือกผู้ให้บริการฐานข้อมูล</label>
+              <select id="cloudProvider">
+                <option value="supabase">Supabase (PostgreSQL REST API)</option>
+                <option value="firestore">Firebase Firestore (REST API)</option>
+              </select>
+            </div>
+
+            <div id="supabaseFields">
+              <div class="field" style="margin-bottom: var(--space-3);">
+                <label for="sbUrl">Supabase Project URL</label>
+                <input type="url" id="sbUrl" placeholder="https://xxxxxxxx.supabase.co">
+              </div>
+              <div class="field" style="margin-bottom: var(--space-3);">
+                <label for="sbKey">Supabase Anon / Publishable Key</label>
+                <input type="password" id="sbKey" placeholder="eyJhbGciOi...">
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="sbTable">ชื่อ Table</label>
+                  <input type="text" id="sbTable" value="roadmap_state" placeholder="roadmap_state">
+                </div>
+                <div class="field">
+                  <label for="sbRecordId">Record ID</label>
+                  <input type="text" id="sbRecordId" value="default_user" placeholder="default_user">
+                </div>
+              </div>
+              <p class="hint-text" style="margin-bottom: var(--space-3);">สร้าง Table ที่มีคอลัมน์ <span class="code-inline">id (text, primary key)</span> และ <span class="code-inline">payload (jsonb)</span></p>
+            </div>
+
+            <div id="firestoreFields" style="display: none;">
+              <div class="form-row">
+                <div class="field">
+                  <label for="fsProjectId">Firebase Project ID</label>
+                  <input type="text" id="fsProjectId" placeholder="my-phd-tracker">
+                </div>
+                <div class="field">
+                  <label for="fsApiKey">Web API Key (ไม่บังคับหากเปิด Rules)</label>
+                  <input type="password" id="fsApiKey" placeholder="AIzaSy...">
+                </div>
+              </div>
+              <div class="field" style="margin-bottom: var(--space-3);">
+                <label for="fsDocPath">Document Path (collection/docId)</label>
+                <input type="text" id="fsDocPath" value="roadmaps/default_user" placeholder="roadmaps/default_user">
+              </div>
+              <p class="hint-text" style="margin-bottom: var(--space-3);">ระบบจะเก็บ JSON ทั้งก้อนไว้ในฟิลด์ <span class="code-inline">payload</span> ของ Document</p>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-secondary">บันทึก Config</button>
+              <button type="button" class="btn btn-primary" id="cloudPullBtn">ดึงข้อมูลจาก Cloud</button>
+              <button type="button" class="btn btn-accent" id="cloudPushBtn">บันทึกลง Cloud</button>
+              <button type="button" class="btn btn-danger-ghost" id="cloudClearBtn">ล้างค่า</button>
+            </div>
+          </form>
+          <div id="cloudLog" class="log-box"></div>
+        </div>
+      </div>
+
+      <!-- METHOD 3: EXPORT / IMPORT JSON -->
+      <div class="card" style="margin-top: var(--space-5);">
+        <span class="sync-badge warn">วิธีที่ 3: Export / Import ไฟล์ .json</span>
+        <div class="tracker-head" style="margin-bottom: var(--space-3);">
+          <div>
+            <h3 class="tracker-title">สำรองและกู้คืนข้อมูลด้วยไฟล์ .json</h3>
+            <p class="section-desc">ดาวน์โหลดไฟล์ไปเก็บใน Google Drive, iCloud หรืออัปโหลดเข้า GitHub Repository ด้วยตนเอง</p>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="exportJsonBtn">Export ข้อมูลเป็น .json</button>
+          <button type="button" class="btn btn-secondary" id="exportDataJsonBtn">ดาวน์โหลดเป็น data.json (สำหรับ GitHub)</button>
+          <label class="btn btn-accent" for="importJsonInput" style="margin: 0; cursor: pointer;">
+            Import ไฟล์ .json
+            <input type="file" id="importJsonInput" accept=".json,application/json" style="display: none;">
+          </label>
+        </div>
+        <div id="jsonLog" class="log-box"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'phd_isan_scholarship_tracker_v1';
+      const SYNC_CONFIG_KEY = 'phd_isan_sync_config_v1';
+
+      const defaultPhases = [
+        {
+          id: 'p1',
+          period: 'ธ.ค. 2569 – ก.พ. 2570',
+          title: 'ระยะที่ 1: ปิดจบบทความ ป.โท + ปูพื้นฐาน IELTS เข้มข้น',
+          items: [
+            {
+              id: 't1',
+              text: 'เช็กเกณฑ์จบและวันตัดรอบสภามหาวิทยาลัยกับบัณฑิตวิทยาลัย',
+              sub: 'ตรวจสอบว่าใช้เพียง Official Acceptance Letter ยื่นขอจบได้ หรือต้องรอ Published Online เพื่อให้สภาฯ อนุมัติทันมีนาคม 2570'
+            },
+            {
+              id: 't2',
+              text: 'ทำข้อสอบ IELTS Mock Test เสมือนจริง 1 ชุด',
+              sub: 'ประเมินจุดอ่อนแยกพาร์ท โดยเฉพาะ Writing และ Speaking'
+            },
+            {
+              id: 't3',
+              text: 'ติวเข้ม IELTS ตั้งเป้า Overall ≥ 6.5 (ทุกพาร์ทไม่ต่ำกว่า 6.0)',
+              sub: 'หากเล็งมหาวิทยาลัยชั้นนำในสหราชอาณาจักรหรือสหรัฐฯ ให้ตั้งเป้า 7.0'
+            },
+            {
+              id: 't4',
+              text: 'วางแกนหัวข้อวิจัย ป.เอก ต่อยอดจากบทความวารสาร ป.โท',
+              sub: 'เชื่อม IE + Logistics เข้ากับ AI / Machine Learning / Optimization'
+            }
+          ]
+        },
+        {
+          id: 'p2',
+          period: 'มี.ค. 2570',
+          title: 'ระยะที่ 2: สภาฯ อนุมัติจบ ป.โท + สอบ IELTS รอบแรก',
+          items: [
+            {
+              id: 't5',
+              text: 'ติดตามผลอนุมัติจบ ป.โท และขอใบรับรองคุณวุฒิ / Transcript ภาษาอังกฤษ',
+              sub: 'เตรียมบทความวารสาร ป.โท เป็น Writing Sample แนบคู่กับ Academic CV'
+            },
+            {
+              id: 't6',
+              text: 'เข้าสอบ IELTS รอบแรกช่วงกลาง–ปลายเดือนมีนาคม 2570',
+              sub: 'สอบตั้งแต่มีนาคมเพื่อให้ทันยื่นทุนช่วง เม.ย.–พ.ค. และมีเวลาสำรองหากต้องสอบซ้ำ'
+            },
+            {
+              id: 't7',
+              text: 'ร่าง Research Proposal ฉบับตั้งต้น (ความยาว 3–5 หน้า)',
+              sub: 'ระบุที่มาปัญหา, Research Gap, วิธีวิทยาด้าน AI/Optimization และประโยชน์ต่ออุตสาหกรรม'
+            }
+          ]
+        },
+        {
+          id: 'p3',
+          period: 'เม.ย. – มิ.ย. 2570',
+          title: 'ระยะที่ 3: เริ่มยื่นทุนสนามแรก + เกาะติดตำแหน่งอาจารย์อีสาน',
+          items: [
+            {
+              id: 't8',
+              text: 'สอบ IELTS รอบสำรอง หรือ One Skill Retake (เฉพาะกรณีคะแนนยังไม่ถึงเป้า)',
+              sub: 'ปิดจ็อบคะแนนภาษาภายในเดือนพฤษภาคม 2570'
+            },
+            {
+              id: 't9',
+              text: 'ยื่นสมัครทุน MEXT รอบสถานทูต หรือ ทุน ก.พ. รอบ 2 (1 เม.ย. – 11 มิ.ย. 2570)',
+              sub: 'สำหรับทุน ก.พ. รอบ 2 ต้องมี Offer จากมหาวิทยาลัยชั้นนำตามเกณฑ์และผลภาษาครบถ้วน'
+            },
+            {
+              id: 't10',
+              text: 'เช็กประกาศรับสมัครอาจารย์วุฒิ ป.โท ในมหาวิทยาลัยภาคอีสาน',
+              sub: 'ติดตามเว็บไซต์กองทรัพยากรบุคคล มข., มทส., ม.อุบลฯ, มมส. และ มทร.อีสาน เพื่อชิงต้นสังกัดก่อนขอทุนลาศึกษาต่อ'
+            }
+          ]
+        },
+        {
+          id: 'p4',
+          period: 'ก.ค. – ก.ย. 2570',
+          title: 'ระยะที่ 4: ส่ง Cold Email หา Professor ต่างประเทศ',
+          items: [
+            {
+              id: 't11',
+              text: 'คัดเลือก Professor ต่างประเทศที่แล็บตรงสาย AI / Logistics / IE จำนวน 10–15 ท่าน',
+              sub: 'ตรวจสอบภาควิชาให้ต่อเนื่องกับสายวิศวกรรมอุตสาหการ/โลจิสติกส์ และเช็กอันดับ QS/THE ของมหาวิทยาลัย'
+            },
+            {
+              id: 't12',
+              text: 'ส่งอีเมลแนะนำตัวพร้อมแนบ CV, Transcript, IELTS, Manuscript และ Research Proposal',
+              sub: 'นัดสัมภาษณ์ออนไลน์และขอใบตอบรับเบื้องต้น (Acceptance Letter)'
+            }
+          ]
+        },
+        {
+          id: 'p5',
+          period: 'ต.ค. – ธ.ค. 2570',
+          title: 'ระยะที่ 5: ฤดูกาลยื่นสมัครทุนใหญ่ทั่วโลก (Peak Season)',
+          items: [
+            {
+              id: 't13',
+              text: 'ยื่นสมัครทุนรัฐบาลไทยรอบปีงบประมาณ 2571 (ทุน ก.พ. กระทรวง อว. / ทุน ก.พ. × UCAS)',
+              sub: 'พร้อมทั้งวุฒิ ป.โท ฉบับสมบูรณ์ ผลงานตีพิมพ์วารสาร และผลสอบ IELTS'
+            },
+            {
+              id: 't14',
+              text: 'ยื่นสมัครทุนรัฐบาลต่างประเทศและทุนมหาวิทยาลัยรอบหลัก',
+              sub: 'MEXT (University Recommendation), DAAD เยอรมนี, CAS-ANSO / CSC จีน, Taiwan ICDF และทุน RA/TA สหรัฐฯ/ยุโรป/สิงคโปร์/ออสเตรเลีย'
+            }
+          ]
+        }
+      ];
+
+      const defaultDocs = [
+        { id: 'd1', text: 'Academic CV (ระบุหัวข้อวิทยานิพนธ์และบทความวารสาร ป.โท)' },
+        { id: 'd2', text: 'ใบรับรองคุณวุฒิและ Transcript ระดับ ป.ตรี และ ป.โท (ภาษาอังกฤษ)' },
+        { id: 'd3', text: 'ไฟล์ Manuscript / บทความวารสารภาษาอังกฤษ (ใช้เป็น Writing Sample)' },
+        { id: 'd4', text: 'ผลสอบ IELTS ฉบับทางการ (เป้าหมาย Overall ≥ 6.5)' },
+        { id: 'd5', text: 'Research Proposal ระดับ ป.เอก (3–5 หน้า)' },
+        { id: 'd6', text: 'จดหมายรับรอง (Recommendation Letters) 2–3 ฉบับจากอาจารย์ที่ปรึกษา' }
+      ];
+
+      const scholarshipsData = [
+        {
+          title: 'ทุนพัฒนาอาจารย์ / สมัครอาจารย์ต้นสังกัด ม.ภาคอีสาน',
+          categories: ['ready2570', 'thai'],
+          statusLabel: 'ยื่นได้ทันทีหลังจบ มี.ค. 70',
+          statusClass: 'tag-ready',
+          period: 'ตามประกาศแต่ละมหาวิทยาลัย (มข., มทส., ม.อุบลฯ, มมส., มทร.อีสาน)',
+          criteria: 'วุฒิ ป.โท สาขา IE / Logistics + บทความตีพิมพ์ + ผลภาษาอังกฤษตามเกณฑ์มหาวิทยาลัย',
+          highlight: 'การันตีตำแหน่งอาจารย์ในภาคอีสานตั้งแต่วันแรกก่อนเดินทางไปเรียนต่อ ป.เอก',
+          links: [
+            { label: 'ข้อมูลทุนพัฒนาอาจารย์ มข.', url: 'https://hr.kku.ac.th/wphrdkku/?page_id=1510' }
+          ]
+        },
+        {
+          title: 'ทุนรัฐบาลญี่ปุ่น (MEXT Scholarship)',
+          categories: ['ready2570', 'foreign'],
+          statusLabel: 'ทันรอบ เม.ย. และ ต.ค. 70',
+          statusClass: 'tag-ready',
+          period: 'รอบสถานทูต เม.ย.–มิ.ย. / รอบมหาวิทยาลัยแนะนำ (University Rec.) ต.ค.–ธ.ค.',
+          criteria: 'ภาษาอังกฤษระดับ CEFR B2 (ราว IELTS 5.5–6.5)',
+          highlight: 'ทุนเต็มจำนวน 100% เด่นด้าน IE, Robotics, Logistics และไม่มีข้อผูกพันชดใช้ทุน',
+          links: [
+            { label: 'ตัวอย่างประกาศ MEXT (University Rec.)', url: 'https://iad.intaff.ku.ac.th/portal/iad/fund_view.php?aWQlM0Q1NDQ=' }
+          ]
+        },
+        {
+          title: 'ทุน ก.พ. รอบ 2 (เช่น ทุน U โดดเด่น) ปี 2570',
+          categories: ['ready2570', 'thai'],
+          statusLabel: 'เปิดรับ เม.ย.–มิ.ย. 70',
+          statusClass: 'tag-ready',
+          period: '1 เมษายน – 11 มิถุนายน 2570',
+          criteria: 'ได้ Offer มหาวิทยาลัย Top 20 ของโลก + ผลสอบ IELTS ตามเกณฑ์',
+          highlight: 'ทันใช้ผล IELTS รอบ มี.ค.–เม.ย. 2570 และกลับมาบรรจุในหน่วยงานภาครัฐ/มหาวิทยาลัยรัฐ',
+          links: [
+            { label: 'หน้าหลักทุนรัฐบาล สำนักงาน ก.พ.', url: 'https://scholar.ocsc.go.th/' },
+            { label: 'สรุปรวมทุนต่างประเทศ', url: 'https://www.dek-d.com/studyabroad/69525/' }
+          ]
+        },
+        {
+          title: 'ทุนรัฐบาลด้านวิทยาศาสตร์และเทคโนโลยี (กระทรวง อว.) — ก.พ.',
+          categories: ['thai'],
+          statusLabel: 'เล็งรอบปลายปี 2570 (ปีงบ 71)',
+          statusClass: 'tag-caution',
+          period: 'รอบปี 2570 ปิด 29 ธ.ค. 2569 (ต้องจบ ป.โท แล้ว) / รอบปี 2571 เปิดช่วงปลายปี 2570',
+          criteria: 'สำเร็จ ป.โท GPA ≥ 3.50, อายุ ≤ 40 ปี (IELTS ≥ 6.0 ยื่นขั้นตอนสมัครเรียน)',
+          highlight: 'ทุนเต็มจำนวน 100% กลับมาทำงานสังกัด อว./มหาวิทยาลัยรัฐ (ชดใช้ทุน 2 เท่า)',
+          links: [
+            { label: 'รายละเอียดทุน อว. ป.เอก', url: 'https://thunnaja.com/scholarship/321-2570' },
+            { label: 'เว็บไซต์รับสมัคร ก.พ.', url: 'https://scholar.ocsc.go.th/' }
+          ]
+        },
+        {
+          title: 'ทุน CAS-ANSO / ทุนรัฐบาลจีน (CSC) & ไต้หวัน (ICDF)',
+          categories: ['ready2570', 'foreign'],
+          statusLabel: 'เด่น AI & Smart Logistics',
+          statusClass: 'tag-ready',
+          period: 'CAS-ANSO ปิด 28 ก.พ. / CSC & ICDF ช่วง ธ.ค. – มี.ค. ของทุกปี (เตรียมยื่นปลายปี 70)',
+          criteria: 'IELTS 6.0–6.5+ สำหรับหลักสูตรนานาชาติ + ใบตอบรับจาก Supervisor',
+          highlight: 'ทุนเต็มจำนวน ค่าครองชีพสูง (CAS-ANSO 6,000–7,000 หยวน/เดือน) ไม่มีข้อผูกพันใช้ทุน',
+          links: [
+            { label: 'คู่มือทุน CAS-ANSO', url: 'https://www.chinascholerships.org/blog/anso-scholarship-guide' },
+            { label: 'ANSO-CAS-TWAS PhD', url: 'https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship' }
+          ]
+        },
+        {
+          title: 'ทุน ก.พ. × UCAS (เรียน ป.เอก วิทย์-เทคโนโลยี ที่จีน)',
+          categories: ['thai'],
+          statusLabel: 'เล็งรอบถัดไปปลายปี 2570',
+          statusClass: 'tag-caution',
+          period: 'รอบปี 2570 ปิด 29 ม.ค. 2570 (ไม่ทันวุฒิ ป.โท และ IELTS) — เตรียมยื่นรอบปี 2571',
+          criteria: 'สำเร็จ ป.โท GPA ≥ 3.50 และต้องยื่น IELTS ≥ 6.0 หรือ TOEFL ≥ 79 ณ วันสมัคร',
+          highlight: 'ไม่ต้องสอบข้อเขียน ก.พ. (คัดเลือกจากเอกสารและสัมภาษณ์) รับรองคุณวุฒิกลับเข้าราชการ/ม.รัฐ',
+          links: [
+            { label: 'เจาะลึกทุน ก.พ. × UCAS', url: 'https://www.dek-d.com/studyabroad/69424/' },
+            { label: 'เงื่อนไขทุนรัฐบาลไปจีน', url: 'https://thunnaja.com/scholarship/347-2570' }
+          ]
+        },
+        {
+          title: 'ทุนเยอรมนี (DAAD) & ตำแหน่งวิจัย PhD ยุโรป',
+          categories: ['ready2570', 'foreign'],
+          statusLabel: 'เปิดรับ ส.ค.–ต.ค. 70',
+          statusClass: 'tag-ready',
+          period: 'ทุน DAAD ส.ค.–ต.ค. (ส่วนตำแหน่ง PhD แบบมีเงินเดือนในยุโรปเปิดรับตลอดปี)',
+          criteria: 'IELTS 6.5+ พร้อม Research Proposal และอาจารย์ที่ปรึกษารองรับ',
+          highlight: 'เยอรมนีและเนเธอร์แลนด์เป็นผู้นำระดับโลกด้าน Logistics & Industry 4.0 ไม่มีข้อผูกพันใช้ทุน',
+          links: [
+            { label: 'ข้อมูลทุนต่างประเทศสำหรับคนไทย', url: 'https://edufriend.co/posts/12-scholarships-abroad-for-thai-students' }
+          ]
+        },
+        {
+          title: 'ทุนผู้ช่วยวิจัย/สอน (RA/TA) สหรัฐฯ / สิงคโปร์ / ออสเตรเลีย',
+          categories: ['ready2570', 'foreign'],
+          statusLabel: 'รอบหลัก ก.ย.–ธ.ค. 70',
+          statusClass: 'tag-ready',
+          period: 'กันยายน – ธันวาคม 2570 (สำหรับเข้าเรียนรอบ Fall)',
+          criteria: 'IELTS 6.5–7.0 (บางมหาวิทยาลัยในสหรัฐฯ อาจใช้ GRE) + ผลงานวิจัยตีพิมพ์',
+          highlight: 'สมัครตรงกับ Professor สาย AI / Operations Research ได้รับยกเว้นค่าเทอมพร้อมเงินเดือนตลอด ป.เอก',
+          links: [
+            { label: 'รวมทุนปริญญาเอกต่างประเทศ', url: 'https://thunnaja.com/scholarships/phd' }
+          ]
+        }
+      ];
+
+      let state = {
+        checked: {},
+        customTasks: [],
+        ieltsLogs: [],
+        profLogs: [],
+        appLogs: [],
+        updatedAt: null
+      };
+
+      let syncConfig = {
+        github: {
+          owner: 'thegreatesthamster',
+          repo: 'phd-isan-roadmap-cloud',
+          branch: 'main',
+          path: 'data.json',
+          token: '',
+          autoSync: false
+        },
+        cloud: {
+          provider: 'supabase',
+          sbUrl: '',
+          sbKey: '',
+          sbTable: 'roadmap_state',
+          sbRecordId: 'default_user',
+          fsProjectId: '',
+          fsApiKey: '',
+          fsDocPath: 'roadmaps/default_user'
+        }
+      };
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+      }
+
+      function setHeaderSyncStatus(status, text) {
+        const dot = document.getElementById('headerSyncDot');
+        const label = document.getElementById('headerSyncText');
+        dot.className = 'sync-dot ' + (status || '');
+        label.textContent = text;
+      }
+
+      function showLog(id, type, msg) {
+        const box = document.getElementById(id);
+        box.className = 'log-box show ' + (type || '');
+        box.textContent = msg;
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            applyParsedState(parsed);
+          }
+        } catch (e) {
+          // Sandboxed fallback
+        }
+        try {
+          const rawCfg = localStorage.getItem(SYNC_CONFIG_KEY);
+          if (rawCfg) {
+            const parsedCfg = JSON.parse(rawCfg);
+            if (parsedCfg && typeof parsedCfg === 'object') {
+              if (parsedCfg.github) syncConfig.github = Object.assign(syncConfig.github, parsedCfg.github);
+              if (parsedCfg.cloud) syncConfig.cloud = Object.assign(syncConfig.cloud, parsedCfg.cloud);
+            }
+          }
+        } catch (e) {
+          // Sandboxed fallback
+        }
+      }
+
+      function applyParsedState(parsed) {
+        if (!parsed || typeof parsed !== 'object') return false;
+        state.checked = parsed.checked && typeof parsed.checked === 'object' ? parsed.checked : {};
+        state.customTasks = Array.isArray(parsed.customTasks) ? parsed.customTasks : [];
+        state.ieltsLogs = Array.isArray(parsed.ieltsLogs) ? parsed.ieltsLogs : [];
+        state.profLogs = Array.isArray(parsed.profLogs) ? parsed.profLogs : [];
+        state.appLogs = Array.isArray(parsed.appLogs) ? parsed.appLogs : [];
+        state.updatedAt = parsed.updatedAt || null;
+        return true;
+      }
+
+      let autoSyncTimer = null;
+      function saveState(skipAutoSync) {
+        state.updatedAt = new Date().toISOString();
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Best-effort persistence
+        }
+        if (!skipAutoSync && syncConfig.github.autoSync && syncConfig.github.token && syncConfig.github.owner && syncConfig.github.repo) {
+          clearTimeout(autoSyncTimer);
+          autoSyncTimer = setTimeout(() => {
+            pushToGitHub(true);
+          }, 900);
+        }
+      }
+
+      function saveSyncConfig() {
+        try {
+          localStorage.setItem(SYNC_CONFIG_KEY, JSON.stringify(syncConfig));
+        } catch (e) {
+          // Best-effort persistence
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function switchTab(target) {
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabPanels = document.querySelectorAll('.tab-panel');
+        tabButtons.forEach((b) => {
+          const active = b.getAttribute('data-tab') === target;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        tabPanels.forEach((panel) => {
+          panel.classList.toggle('active', panel.id === 'tab-' + target);
+        });
+      }
+
+      // Tabs logic
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      document.getElementById('quickSyncBtn').addEventListener('click', () => {
+        switchTab('cloudsync');
+      });
+
+      // Render Roadmap & Document Checklists
+      function renderChecklists() {
+        const phasesContainer = document.getElementById('roadmapPhases');
+        phasesContainer.innerHTML = defaultPhases.map((phase) => {
+          const customForPhase = state.customTasks.filter((ct) => ct.phase === phase.id);
+          const allItemsHtml = phase.items.map((item) => {
+            const isDone = !!state.checked[item.id];
+            return `
+              <li class="check-item ${isDone ? 'done' : ''}">
+                <input type="checkbox" id="chk-${item.id}" data-check-id="${item.id}" ${isDone ? 'checked' : ''}>
+                <label class="check-label" for="chk-${item.id}">
+                  ${escapeHtml(item.text)}
+                  <span class="check-sub">${escapeHtml(item.sub)}</span>
+                </label>
+              </li>
+            `;
+          }).concat(customForPhase.map((ct) => {
+            const isDone = !!state.checked[ct.id];
+            return `
+              <li class="check-item ${isDone ? 'done' : ''}">
+                <input type="checkbox" id="chk-${ct.id}" data-check-id="${ct.id}" ${isDone ? 'checked' : ''}>
+                <label class="check-label" for="chk-${ct.id}">
+                  ${escapeHtml(ct.text)}
+                </label>
+                <button type="button" class="delete-inline-btn" data-remove-task="${ct.id}" aria-label="ลบรายการ">ลบ</button>
+              </li>
+            `;
+          })).join('');
+
+          return `
+            <div class="phase-card">
+              <div class="phase-header">
+                <div>
+                  <span class="phase-period">${escapeHtml(phase.period)}</span>
+                  <h3 class="phase-name">${escapeHtml(phase.title)}</h3>
+                </div>
+              </div>
+              <ul class="checklist">${allItemsHtml}</ul>
+            </div>
+          `;
+        }).join('');
+
+        const docContainer = document.getElementById('docChecklist');
+        docContainer.innerHTML = defaultDocs.map((doc) => {
+          const isDone = !!state.checked[doc.id];
+          return `
+            <li class="check-item ${isDone ? 'done' : ''}">
+              <input type="checkbox" id="chk-${doc.id}" data-check-id="${doc.id}" ${isDone ? 'checked' : ''}>
+              <label class="check-label" for="chk-${doc.id}">${escapeHtml(doc.text)}</label>
+            </li>
+          `;
+        }).join('');
+
+        updateProgress();
+      }
+
+      function updateProgress() {
+        const allIds = [];
+        defaultPhases.forEach((p) => p.items.forEach((i) => allIds.push(i.id)));
+        defaultDocs.forEach((d) => allIds.push(d.id));
+        state.customTasks.forEach((ct) => allIds.push(ct.id));
+
+        const total = allIds.length;
+        const completed = allIds.filter((id) => !!state.checked[id]).length;
+        const pct = total > 0 ? Math.round((completed / total) * 100) : 0;
+
+        document.getElementById('overallProgressPct').textContent = pct + '%';
+        document.getElementById('overallProgressBar').style.width = pct + '%';
+        document.getElementById('overallProgressText').textContent =
+          completed === 0
+            ? 'เริ่มติ๊กเช็กลิสต์แต่ละระยะเพื่อติดตามความพร้อมของคุณ'
+            : `ดำเนินการเสร็จแล้ว ${completed} จาก ${total} รายการในแผนเตรียมตัวและคลังเอกสาร`;
+      }
+
+      document.getElementById('tab-roadmap').addEventListener('change', (e) => {
+        const chk = e.target.closest('input[data-check-id]');
+        if (!chk) return;
+        const id = chk.getAttribute('data-check-id');
+        state.checked[id] = chk.checked;
+        saveState();
+        renderChecklists();
+      });
+
+      document.getElementById('roadmapPhases').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-remove-task]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-remove-task');
+        state.customTasks = state.customTasks.filter((t) => t.id !== id);
+        delete state.checked[id];
+        saveState();
+        renderChecklists();
+      });
+
+      document.getElementById('customTaskForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const phase = document.getElementById('customTaskPhase').value;
+        const titleInput = document.getElementById('customTaskTitle');
+        const err = document.getElementById('customTaskError');
+        const val = titleInput.value.trim();
+        if (!val) {
+          err.style.display = 'block';
+          titleInput.focus();
+          return;
+        }
+        err.style.display = 'none';
+        state.customTasks.push({
+          id: 'ct_' + Date.now(),
+          phase: phase,
+          text: val
+        });
+        titleInput.value = '';
+        saveState();
+        renderChecklists();
+      });
+
+      // Render Scholarships
+      let currentFilter = 'all';
+      function renderScholarships() {
+        const grid = document.getElementById('scholarshipGrid');
+        const filtered = scholarshipsData.filter((s) =>
+          currentFilter === 'all' ? true : s.categories.includes(currentFilter)
+        );
+
+        grid.innerHTML = filtered.map((s) => {
+          const linksHtml = s.links.map((l) =>
+            `<a class="ext-link" href="${l.url}" target="_blank" rel="noopener">${escapeHtml(l.label)} ↗</a>`
+          ).join('');
+          return `
+            <article class="scholar-card">
+              <div>
+                <div class="scholar-top">
+                  <span class="scholar-tag ${s.statusClass}">${escapeHtml(s.statusLabel)}</span>
+                </div>
+                <h3 class="scholar-title">${escapeHtml(s.title)}</h3>
+                <ul class="scholar-meta">
+                  <li><strong>ช่วงรับสมัคร:</strong> ${escapeHtml(s.period)}</li>
+                  <li><strong>เกณฑ์สำคัญ:</strong> ${escapeHtml(s.criteria)}</li>
+                  <li><strong>จุดเด่น & เงื่อนไข:</strong> ${escapeHtml(s.highlight)}</li>
+                </ul>
+              </div>
+              <div class="scholar-links">${linksHtml}</div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      document.querySelectorAll('.filter-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          currentFilter = pill.getAttribute('data-filter');
+          document.querySelectorAll('.filter-pill').forEach((p) => p.classList.toggle('active', p === pill));
+          renderScholarships();
+        });
+      });
+
+      // Calculate official IELTS rounding (nearest 0.5)
+      function calcIeltsOverall(l, r, w, s) {
+        const avg = (l + r + w + s) / 4;
+        return (Math.round(avg * 2) / 2).toFixed(1);
+      }
+
+      // Tracker 1: IELTS
+      function renderIelts() {
+        const container = document.getElementById('ieltsListContainer');
+        if (state.ieltsLogs.length === 0) {
+          container.innerHTML = `
+            <div class="empty-state">
+              ยังไม่มีบันทึกคะแนน IELTS — ลองทำ Mock Test ชุดแรกแล้วนำคะแนนแต่ละพาร์ทมาบันทึกเพื่อดูพัฒนาการเทียบเป้าหมาย Overall ≥ 6.5
+            </div>
+          `;
+          return;
+        }
+
+        const rows = state.ieltsLogs.map((item) => `
+          <tr>
+            <td>${escapeHtml(item.date)}</td>
+            <td>${escapeHtml(item.type)}</td>
+            <td class="num-col">${Number(item.l).toFixed(1)}</td>
+            <td class="num-col">${Number(item.r).toFixed(1)}</td>
+            <td class="num-col">${Number(item.w).toFixed(1)}</td>
+            <td class="num-col">${Number(item.s).toFixed(1)}</td>
+            <td class="num-col"><strong>${escapeHtml(item.overall)}</strong></td>
+            <td class="num-col">
+              <button type="button" class="btn btn-danger-ghost" data-del-ielts="${item.id}">ลบ</button>
+            </td>
+          </tr>
+        `).join('');
+
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>วันที่</th>
+                  <th>ประเภทการสอบ</th>
+                  <th class="num-col">Listening</th>
+                  <th class="num-col">Reading</th>
+                  <th class="num-col">Writing</th>
+                  <th class="num-col">Speaking</th>
+                  <th class="num-col">Overall</th>
+                  <th class="num-col">จัดการ</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      document.getElementById('ieltsForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const date = document.getElementById('ieltsDate').value;
+        const type = document.getElementById('ieltsType').value;
+        const l = parseFloat(document.getElementById('ieltsL').value);
+        const r = parseFloat(document.getElementById('ieltsR').value);
+        const w = parseFloat(document.getElementById('ieltsW').value);
+        const s = parseFloat(document.getElementById('ieltsS').value);
+        const err = document.getElementById('ieltsError');
+
+        const validScore = (n) => !Number.isNaN(n) && n >= 0 && n <= 9;
+        if (!date || !validScore(l) || !validScore(r) || !validScore(w) || !validScore(s)) {
+          err.style.display = 'block';
+          return;
+        }
+        err.style.display = 'none';
+
+        state.ieltsLogs.unshift({
+          id: 'il_' + Date.now(),
+          date,
+          type,
+          l,
+          r,
+          w,
+          s,
+          overall: calcIeltsOverall(l, r, w, s)
+        });
+        e.target.reset();
+        saveState();
+        renderIelts();
+      });
+
+      document.getElementById('ieltsListContainer').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-del-ielts]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-del-ielts');
+        state.ieltsLogs = state.ieltsLogs.filter((x) => x.id !== id);
+        saveState();
+        renderIelts();
+      });
+
+      // Tracker 2: Professors
+      function renderProfs() {
+        const container = document.getElementById('profListContainer');
+        if (state.profLogs.length === 0) {
+          container.innerHTML = `
+            <div class="empty-state">
+              ยังไม่มีรายชื่อ Professor ที่บันทึกไว้ — เริ่มลิสต์อาจารย์สาย AI / Logistics / IE ที่สนใจติดต่อเพื่อเตรียมส่ง Cold Email
+            </div>
+          `;
+          return;
+        }
+
+        const statuses = ['เตรียมข้อมูล', 'ส่งอีเมลแล้ว', 'นัดสัมภาษณ์', 'ได้ใบตอบรับแล้ว', 'ปฏิเสธ / เต็ม'];
+        const rows = state.profLogs.map((item) => {
+          const opts = statuses.map((st) =>
+            `<option value="${escapeHtml(st)}" ${item.status === st ? 'selected' : ''}>${escapeHtml(st)}</option>`
+          ).join('');
+          return `
+            <tr>
+              <td><strong>${escapeHtml(item.name)}</strong></td>
+              <td>${escapeHtml(item.uni)}</td>
+              <td>${escapeHtml(item.topic || '-')}</td>
+              <td>
+                <select data-status-prof="${item.id}" aria-label="อัปเดตสถานะการติดต่อ" style="font: inherit; font-size: 13px; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--border-strong);">
+                  ${opts}
+                </select>
+              </td>
+              <td class="num-col">
+                <button type="button" class="btn btn-danger-ghost" data-del-prof="${item.id}">ลบ</button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ชื่อ Professor</th>
+                  <th>มหาวิทยาลัย / ประเทศ</th>
+                  <th>หัวข้อวิจัย / แล็บ</th>
+                  <th>สถานะ</th>
+                  <th class="num-col">จัดการ</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      document.getElementById('profForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('profName').value.trim();
+        const uni = document.getElementById('profUni').value.trim();
+        const topic = document.getElementById('profTopic').value.trim();
+        const status = document.getElementById('profStatus').value;
+        const err = document.getElementById('profError');
+
+        if (!name || !uni) {
+          err.style.display = 'block';
+          return;
+        }
+        err.style.display = 'none';
+
+        state.profLogs.unshift({
+          id: 'pr_' + Date.now(),
+          name,
+          uni,
+          topic,
+          status
+        });
+        e.target.reset();
+        saveState();
+        renderProfs();
+      });
+
+      document.getElementById('profListContainer').addEventListener('change', (e) => {
+        const sel = e.target.closest('select[data-status-prof]');
+        if (!sel) return;
+        const id = sel.getAttribute('data-status-prof');
+        const target = state.profLogs.find((x) => x.id === id);
+        if (target) {
+          target.status = sel.value;
+          saveState();
+        }
+      });
+
+      document.getElementById('profListContainer').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-del-prof]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-del-prof');
+        state.profLogs = state.profLogs.filter((x) => x.id !== id);
+        saveState();
+        renderProfs();
+      });
+
+      // Tracker 3: Isan University & Scholarship Applications
+      function renderApps() {
+        const container = document.getElementById('appListContainer');
+        if (state.appLogs.length === 0) {
+          container.innerHTML = `
+            <div class="empty-state">
+              ยังไม่มีรายการติดตามประกาศรับอาจารย์หรือทุน — เพิ่มชื่อมหาวิทยาลัยในภาคอีสานหรือทุนที่เล็งยื่นเพื่อติดตามกำหนดวันปิดรับสมัคร
+            </div>
+          `;
+          return;
+        }
+
+        const statuses = ['กำลังติดตามประกาศ', 'กำลังเตรียมเอกสาร', 'ยื่นใบสมัครแล้ว', 'รอสัมภาษณ์ / ประกาศผล', 'ผ่านการคัดเลือก'];
+        const rows = state.appLogs.map((item) => {
+          const opts = statuses.map((st) =>
+            `<option value="${escapeHtml(st)}" ${item.status === st ? 'selected' : ''}>${escapeHtml(st)}</option>`
+          ).join('');
+          return `
+            <tr>
+              <td><strong>${escapeHtml(item.org)}</strong></td>
+              <td>${escapeHtml(item.role || '-')}</td>
+              <td>${escapeHtml(item.deadline || 'ตามประกาศ')}</td>
+              <td>
+                <select data-status-app="${item.id}" aria-label="อัปเดตสถานะการสมัคร" style="font: inherit; font-size: 13px; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--border-strong);">
+                  ${opts}
+                </select>
+              </td>
+              <td class="num-col">
+                <button type="button" class="btn btn-danger-ghost" data-del-app="${item.id}">ลบ</button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>มหาวิทยาลัย / ชื่อทุน</th>
+                  <th>สาขา / ประเภท</th>
+                  <th>วันปิดรับสมัคร</th>
+                  <th>สถานะ</th>
+                  <th class="num-col">จัดการ</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      document.getElementById('appForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const org = document.getElementById('appOrg').value.trim();
+        const role = document.getElementById('appRole').value.trim();
+        const deadline = document.getElementById('appDeadline').value;
+        const status = document.getElementById('appStatus').value;
+        const err = document.getElementById('appError');
+
+        if (!org) {
+          err.style.display = 'block';
+          return;
+        }
+        err.style.display = 'none';
+
+        state.appLogs.unshift({
+          id: 'ap_' + Date.now(),
+          org,
+          role,
+          deadline,
+          status
+        });
+        e.target.reset();
+        saveState();
+        renderApps();
+      });
+
+      document.getElementById('appListContainer').addEventListener('change', (e) => {
+        const sel = e.target.closest('select[data-status-app]');
+        if (!sel) return;
+        const id = sel.getAttribute('data-status-app');
+        const target = state.appLogs.find((x) => x.id === id);
+        if (target) {
+          target.status = sel.value;
+          saveState();
+        }
+      });
+
+      document.getElementById('appListContainer').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-del-app]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-del-app');
+        state.appLogs = state.appLogs.filter((x) => x.id !== id);
+        saveState();
+        renderApps();
+      });
+
+      // ==========================================
+      // TAB 5: CLOUD SYNC & BACKUP LOGIC
+      // ==========================================
+      function populateSyncForms() {
+        document.getElementById('ghOwner').value = syncConfig.github.owner || '';
+        document.getElementById('ghRepo').value = syncConfig.github.repo || '';
+        document.getElementById('ghBranch').value = syncConfig.github.branch || 'main';
+        document.getElementById('ghPath').value = syncConfig.github.path || 'data.json';
+        document.getElementById('ghToken').value = syncConfig.github.token || '';
+        document.getElementById('ghAutoSync').checked = !!syncConfig.github.autoSync;
+
+        document.getElementById('cloudProvider').value = syncConfig.cloud.provider || 'supabase';
+        document.getElementById('sbUrl').value = syncConfig.cloud.sbUrl || '';
+        document.getElementById('sbKey').value = syncConfig.cloud.sbKey || '';
+        document.getElementById('sbTable').value = syncConfig.cloud.sbTable || 'roadmap_state';
+        document.getElementById('sbRecordId').value = syncConfig.cloud.sbRecordId || 'default_user';
+        document.getElementById('fsProjectId').value = syncConfig.cloud.fsProjectId || '';
+        document.getElementById('fsApiKey').value = syncConfig.cloud.fsApiKey || '';
+        document.getElementById('fsDocPath').value = syncConfig.cloud.fsDocPath || 'roadmaps/default_user';
+        toggleCloudProviderFields();
+      }
+
+      function toggleCloudProviderFields() {
+        const provider = document.getElementById('cloudProvider').value;
+        document.getElementById('supabaseFields').style.display = provider === 'supabase' ? 'block' : 'none';
+        document.getElementById('firestoreFields').style.display = provider === 'firestore' ? 'block' : 'none';
+      }
+
+      document.getElementById('cloudProvider').addEventListener('change', toggleCloudProviderFields);
+
+      function readGithubForm() {
+        syncConfig.github = {
+          owner: document.getElementById('ghOwner').value.trim(),
+          repo: document.getElementById('ghRepo').value.trim(),
+          branch: document.getElementById('ghBranch').value.trim() || 'main',
+          path: document.getElementById('ghPath').value.trim() || 'data.json',
+          token: document.getElementById('ghToken').value.trim(),
+          autoSync: document.getElementById('ghAutoSync').checked
+        };
+        saveSyncConfig();
+      }
+
+      function readCloudForm() {
+        syncConfig.cloud = {
+          provider: document.getElementById('cloudProvider').value,
+          sbUrl: document.getElementById('sbUrl').value.trim().replace(/\/+$/, ''),
+          sbKey: document.getElementById('sbKey').value.trim(),
+          sbTable: document.getElementById('sbTable').value.trim() || 'roadmap_state',
+          sbRecordId: document.getElementById('sbRecordId').value.trim() || 'default_user',
+          fsProjectId: document.getElementById('fsProjectId').value.trim(),
+          fsApiKey: document.getElementById('fsApiKey').value.trim(),
+          fsDocPath: document.getElementById('fsDocPath').value.trim().replace(/^\/+|\/+$/g, '') || 'roadmaps/default_user'
+        };
+        saveSyncConfig();
+      }
+
+      // UTF-8 safe Base64 helpers for Thai text
+      function utf8ToBase64(str) {
+        const bytes = new TextEncoder().encode(str);
+        let binary = '';
+        for (let i = 0; i < bytes.length; i++) {
+          binary += String.fromCharCode(bytes[i]);
+        }
+        return btoa(binary);
+      }
+
+      function base64ToUtf8(b64) {
+        const clean = b64.replace(/\s/g, '');
+        const binary = atob(clean);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+        return new TextDecoder().decode(bytes);
+      }
+
+      function renderAll() {
+        renderChecklists();
+        renderIelts();
+        renderProfs();
+        renderApps();
+      }
+
+      // Method 1: GitHub API
+      document.getElementById('githubSyncForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        readGithubForm();
+        showLog('ghLog', 'ok', 'บันทึกการตั้งค่า GitHub API ลงในเบราว์เซอร์เรียบร้อยแล้ว');
+        showToast('บันทึกการตั้งค่า GitHub แล้ว');
+      });
+
+      document.getElementById('ghClearBtn').addEventListener('click', () => {
+        document.getElementById('ghToken').value = '';
+        document.getElementById('ghAutoSync').checked = false;
+        readGithubForm();
+        showLog('ghLog', '', 'ล้าง Token ออกจากเบราว์เซอร์เรียบร้อยแล้ว');
+        setHeaderSyncStatus('', 'บันทึกในเครื่อง (LocalStorage)');
+      });
+
+      async function pullFromGitHub() {
+        readGithubForm();
+        const { owner, repo, branch, path, token } = syncConfig.github;
+        if (!owner || !repo || !path) {
+          showLog('ghLog', 'err', 'กรุณาระบุ Owner, ชื่อ Repository และไฟล์เป้าหมาย');
+          return;
+        }
+        setHeaderSyncStatus('busy', 'กำลังดึงข้อมูลจาก GitHub...');
+        showLog('ghLog', '', 'กำลังเชื่อมต่อ GitHub API...');
+        try {
+          const url = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${encodeURIComponent(branch)}&_t=${Date.now()}`;
+          const headers = { 'Accept': 'application/vnd.github+json' };
+          if (token) headers['Authorization'] = `Bearer ${token}`;
+          const res = await fetch(url, { headers });
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}: ไม่พบไฟล์หรือสิทธิ์ไม่เพียงพอ`);
+          }
+          const data = await res.json();
+          const jsonText = base64ToUtf8(data.content || '');
+          const parsed = JSON.parse(jsonText);
+          applyParsedState(parsed);
+          saveState(true);
+          renderAll();
+          setHeaderSyncStatus('ok', 'ซิงก์จาก GitHub แล้ว');
+          showLog('ghLog', 'ok', `ดึงข้อมูลจาก ${owner}/${repo}/${path} สำเร็จ (${new Date().toLocaleTimeString('th-TH')})`);
+          showToast('ดึงข้อมูลจาก GitHub สำเร็จ');
+        } catch (err) {
+          setHeaderSyncStatus('err', 'ซิงก์ GitHub ไม่สำเร็จ');
+          showLog('ghLog', 'err', 'ดึงข้อมูลไม่สำเร็จ: ' + err.message);
+        }
+      }
+
+      async function pushToGitHub(isAuto) {
+        readGithubForm();
+        const { owner, repo, branch, path, token } = syncConfig.github;
+        if (!owner || !repo || !path || !token) {
+          if (!isAuto) showLog('ghLog', 'err', 'กรุณาระบุ Owner, Repository, ไฟล์ และ Personal Access Token');
+          return;
+        }
+        setHeaderSyncStatus('busy', 'กำลังบันทึกลง GitHub...');
+        if (!isAuto) showLog('ghLog', '', 'กำลังตรวจสอบไฟล์เดิมและบันทึกขึ้น GitHub...');
+        try {
+          const apiBase = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${path.split('/').map(encodeURIComponent).join('/')}`;
+          const headers = {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          };
+
+          let sha = null;
+          const checkRes = await fetch(`${apiBase}?ref=${encodeURIComponent(branch)}&_t=${Date.now()}`, { headers });
+          if (checkRes.ok) {
+            const existing = await checkRes.json();
+            sha = existing.sha;
+          } else if (checkRes.status !== 404) {
+            throw new Error(`ตรวจสอบไฟล์ไม่สำเร็จ (HTTP ${checkRes.status})`);
+          }
+
+          state.updatedAt = new Date().toISOString();
+          const bodyPayload = {
+            message: `Update roadmap data (${new Date().toLocaleString('th-TH')})`,
+            content: utf8ToBase64(JSON.stringify(state, null, 2)),
+            branch: branch
+          };
+          if (sha) bodyPayload.sha = sha;
+
+          const putRes = await fetch(apiBase, {
+            method: 'PUT',
+            headers,
+            body: JSON.stringify(bodyPayload)
+          });
+
+          if (!putRes.ok) {
+            const errJson = await putRes.json().catch(() => ({}));
+            throw new Error(errJson.message || `HTTP ${putRes.status}`);
+          }
+
+          setHeaderSyncStatus('ok', 'บันทึกลง GitHub แล้ว');
+          showLog('ghLog', 'ok', `บันทึกลง ${owner}/${repo}/${path} สำเร็จ (${new Date().toLocaleTimeString('th-TH')})`);
+          if (!isAuto) showToast('บันทึกลง GitHub สำเร็จ');
+        } catch (err) {
+          setHeaderSyncStatus('err', 'บันทึก GitHub ไม่สำเร็จ');
+          showLog('ghLog', 'err', 'บันทึกลง GitHub ไม่สำเร็จ: ' + err.message);
+        }
+      }
+
+      document.getElementById('ghPullBtn').addEventListener('click', pullFromGitHub);
+      document.getElementById('ghPushBtn').addEventListener('click', () => pushToGitHub(false));
+
+      // Method 2: Cloud DB (Supabase & Firestore REST API)
+      document.getElementById('cloudDbForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        readCloudForm();
+        showLog('cloudLog', 'ok', 'บันทึกการตั้งค่า Cloud Database ลงเบราว์เซอร์เรียบร้อยแล้ว');
+        showToast('บันทึกการตั้งค่า Cloud แล้ว');
+      });
+
+      document.getElementById('cloudClearBtn').addEventListener('click', () => {
+        document.getElementById('sbUrl').value = '';
+        document.getElementById('sbKey').value = '';
+        document.getElementById('fsProjectId').value = '';
+        document.getElementById('fsApiKey').value = '';
+        readCloudForm();
+        showLog('cloudLog', '', 'ล้างการตั้งค่า Cloud Database เรียบร้อยแล้ว');
+      });
+
+      document.getElementById('cloudPullBtn').addEventListener('click', async () => {
+        readCloudForm();
+        const c = syncConfig.cloud;
+        setHeaderSyncStatus('busy', 'กำลังดึงข้อมูลจาก Cloud...');
+        showLog('cloudLog', '', 'กำลังเชื่อมต่อ Cloud Database...');
+        try {
+          let loadedPayload = null;
+          if (c.provider === 'supabase') {
+            if (!c.sbUrl || !c.sbKey) throw new Error('กรุณาระบุ Supabase Project URL และ Anon Key');
+            const url = `${c.sbUrl}/rest/v1/${encodeURIComponent(c.sbTable)}?id=eq.${encodeURIComponent(c.sbRecordId)}&select=payload`;
+            const res = await fetch(url, {
+              headers: {
+                'apikey': c.sbKey,
+                'Authorization': `Bearer ${c.sbKey}`
+              }
+            });
+            if (!res.ok) throw new Error(`Supabase HTTP ${res.status}`);
+            const rows = await res.json();
+            if (!Array.isArray(rows) || rows.length === 0) throw new Error('ยังไม่มีข้อมูลสำหรับ Record ID นี้บน Supabase');
+            loadedPayload = rows[0].payload;
+          } else {
+            if (!c.fsProjectId || !c.fsDocPath) throw new Error('กรุณาระบุ Firebase Project ID และ Document Path');
+            const keyQuery = c.fsApiKey ? `?key=${encodeURIComponent(c.fsApiKey)}` : '';
+            const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(c.fsProjectId)}/databases/(default)/documents/${c.fsDocPath}${keyQuery}`;
+            const res = await fetch(url);
+            if (!res.ok) throw new Error(`Firestore HTTP ${res.status}`);
+            const doc = await res.json();
+            const rawStr = doc && doc.fields && doc.fields.payload && doc.fields.payload.stringValue;
+            if (!rawStr) throw new Error('ไม่พบฟิลด์ payload ใน Firestore Document');
+            loadedPayload = JSON.parse(rawStr);
+          }
+
+          applyParsedState(loadedPayload);
+          saveState(true);
+          renderAll();
+          setHeaderSyncStatus('ok', 'ซิงก์จาก Cloud แล้ว');
+          showLog('cloudLog', 'ok', `ดึงข้อมูลจาก ${c.provider === 'supabase' ? 'Supabase' : 'Firestore'} สำเร็จ (${new Date().toLocaleTimeString('th-TH')})`);
+          showToast('ดึงข้อมูลจาก Cloud สำเร็จ');
+        } catch (err) {
+          setHeaderSyncStatus('err', 'ซิงก์ Cloud ไม่สำเร็จ');
+          showLog('cloudLog', 'err', 'ดึงข้อมูลไม่สำเร็จ: ' + err.message);
+        }
+      });
+
+      document.getElementById('cloudPushBtn').addEventListener('click', async () => {
+        readCloudForm();
+        const c = syncConfig.cloud;
+        setHeaderSyncStatus('busy', 'กำลังบันทึกลง Cloud...');
+        showLog('cloudLog', '', 'กำลังอัปโหลดข้อมูลขึ้น Cloud Database...');
+        try {
+          state.updatedAt = new Date().toISOString();
+          if (c.provider === 'supabase') {
+            if (!c.sbUrl || !c.sbKey) throw new Error('กรุณาระบุ Supabase Project URL และ Anon Key');
+            const url = `${c.sbUrl}/rest/v1/${encodeURIComponent(c.sbTable)}`;
+            const res = await fetch(url, {
+              method: 'POST',
+              headers: {
+                'apikey': c.sbKey,
+                'Authorization': `Bearer ${c.sbKey}`,
+                'Content-Type': 'application/json',
+                'Prefer': 'resolution=merge-duplicates'
+              },
+              body: JSON.stringify([{ id: c.sbRecordId, payload: state }])
+            });
+            if (!res.ok) throw new Error(`Supabase HTTP ${res.status}`);
+          } else {
+            if (!c.fsProjectId || !c.fsDocPath) throw new Error('กรุณาระบุ Firebase Project ID และ Document Path');
+            const keyQuery = c.fsApiKey ? `?key=${encodeURIComponent(c.fsApiKey)}` : '';
+            const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(c.fsProjectId)}/databases/(default)/documents/${c.fsDocPath}${keyQuery}`;
+            const res = await fetch(url, {
+              method: 'PATCH',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                fields: {
+                  payload: { stringValue: JSON.stringify(state) },
+                  updatedAt: { stringValue: state.updatedAt }
+                }
+              })
+            });
+            if (!res.ok) throw new Error(`Firestore HTTP ${res.status}`);
+          }
+
+          setHeaderSyncStatus('ok', 'บันทึกลง Cloud แล้ว');
+          showLog('cloudLog', 'ok', `บันทึกลง ${c.provider === 'supabase' ? 'Supabase' : 'Firestore'} สำเร็จ (${new Date().toLocaleTimeString('th-TH')})`);
+          showToast('บันทึกลง Cloud สำเร็จ');
+        } catch (err) {
+          setHeaderSyncStatus('err', 'บันทึก Cloud ไม่สำเร็จ');
+          showLog('cloudLog', 'err', 'บันทึกลง Cloud ไม่สำเร็จ: ' + err.message);
+        }
+      });
+
+      // Method 3: Export / Import JSON
+      function downloadJsonFile(filename) {
+        state.updatedAt = new Date().toISOString();
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showLog('jsonLog', 'ok', `ดาวน์โหลดไฟล์ ${filename} เรียบร้อยแล้ว`);
+        showToast(`ดาวน์โหลด ${filename} แล้ว`);
+      }
+
+      document.getElementById('exportJsonBtn').addEventListener('click', () => {
+        const dateStr = new Date().toISOString().slice(0, 10);
+        downloadJsonFile(`phd-roadmap-backup-${dateStr}.json`);
+      });
+
+      document.getElementById('exportDataJsonBtn').addEventListener('click', () => {
+        downloadJsonFile('data.json');
+      });
+
+      document.getElementById('importJsonInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || ''));
+            if (!parsed || typeof parsed !== 'object' || (!parsed.checked && !parsed.ieltsLogs && !parsed.profLogs && !parsed.appLogs)) {
+              throw new Error('รูปแบบไฟล์ไม่ตรงกับข้อมูลของระบบ');
+            }
+            applyParsedState(parsed);
+            saveState();
+            renderAll();
+            showLog('jsonLog', 'ok', `นำเข้าข้อมูลจากไฟล์ ${file.name} สำเร็จ`);
+            showToast('นำเข้าข้อมูลสำเร็จ');
+          } catch (err) {
+            showLog('jsonLog', 'err', 'นำเข้าไฟล์ไม่สำเร็จ: ' + err.message);
+          } finally {
+            e.target.value = '';
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      // Initialize
+      loadState();
+      populateSyncForms();
+      renderAll();
+      renderScholarships();
+    })();
+  </script>
+</body>
+</html>
